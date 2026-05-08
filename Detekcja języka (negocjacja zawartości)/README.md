@@ -1,0 +1,1 @@
+Projekt edukacyjny polegający na odczycie języka użytkownika z przeglądarki (nagłówek Accept-Language) oraz zwracaniu odpowiedniej treści w formacie JSON.

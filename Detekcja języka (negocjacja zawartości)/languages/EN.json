@@ -1,0 +1,10 @@
+{
+  "language": "EN",
+  "paragraphs": {
+    "string1": "This paragraph is an introduction, the next paragraphs will mention a few sentences about my favorite free time activities, or computer games, or things that I like or are interested in, etc. (mainly texts from Wikipedia)\n",
+    "string2": "Guitar: Guitar (Spanish: guitarra) - a musical instrument from the plucked string group with a soundboard, neck and frets on the fingerboard.\n Usually it has 6 strings, but you can also find guitars with four, five, seven, eight, ten or twelve strings. [1].\n This instrument plays an important role in blues, country, flamenco, rock and many forms of pop music.\n",
+    "string3": "Satisfactory: Satisfactory is a 2024 factory simulation game created by Coffee Stain Studios for Windows.\n The player (Pioneer) is dropped on an alien planet with a handful of tools and must use the planet's natural resources to build increasingly complex factories .\n The initial goal is to build a space elevator through which Pioneer will begin supplying the mega-corporation the player works for (FICSIT Inc.) with more and more more complex components for their unknown but considered prudent purposes.\n These exports unlock access to new technologies, which in turn opens up a new level of manufacturing and refinement machinery that supports the production of the next phase of parts to be supplied to FICSIT.\n",
+    "string4": "Heavy metal: Heavy metal (colloquially metal) - a derivative of rock music[1][2] created at the turn of the 1960s and 1970s in Great Britain and the United States[3].\n The genre is characterized by heavy and sharp sounds, distorted guitar solos, dynamic rhythm section and multitude of vocal techniques.\n",
+    "string5": "Programming: Computer programming - the process of creating a computer program that is to perform specific tasks defined in a programming language.\nThe source code is written in a programming language..\n"
+  }
+}
